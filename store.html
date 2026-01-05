@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LeoMC Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="store">
+
+    <h1>Welcome, <span id="player"></span></h1>
+    <p class="ip">Server IP: <b>play.ultimis.net</b></p>
+
+    <div class="products">
+        <div class="product">
+            <h2>⚔️ Frost Sword</h2>
+            <p>Level 190</p>
+            <p class="price">7$</p>
+            <button onclick="buy('Frost Sword - Lvl 190', 7)">Buy</button>
+        </div>
+
+        <div class="product">
+            <h2>⚔️ Frost Sword</h2>
+            <p>Level 160</p>
+            <p class="price">5$</p>
+            <button onclick="buy('Frost Sword - Lvl 160', 5)">Buy</button>
+        </div>
+    </div>
+
+    <div class="cart">
+        <h2>🛒 Cart</h2>
+        <ul id="cart"></ul>
+        <p>Total: <span id="total">0</span>$</p>
+        <button class="pay" onclick="pay()">Pay</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
